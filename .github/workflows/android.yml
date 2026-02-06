@@ -19,7 +19,7 @@ jobs:
 
       - run: chmod +x gradlew
 
-      - run: ./gradlew bundleRelease
+      - run: - run: ./gradlew bundleRelease --stacktrace --info --debug
 
       - uses: actions/upload-artifact@v4
         with:
